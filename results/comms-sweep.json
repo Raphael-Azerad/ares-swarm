@@ -1,0 +1,61 @@
+{
+ "generatedBy": "tools/experiment.js --sweep",
+ "opts": {
+  "seeds": [
+   101,
+   202,
+   303,
+   404,
+   505,
+   606,
+   707,
+   808,
+   909,
+   1010
+  ],
+  "steps": 400,
+  "failure": {
+   "tick": 200,
+   "rover": 1
+  },
+  "model": "v0.2"
+ },
+ "rows": [
+  {
+   "commsRange": 4,
+   "coverageMean": 0.6476946179640738,
+   "coverageStd": 0.129197972382317,
+   "n": 10
+  },
+  {
+   "commsRange": 8,
+   "coverageMean": 0.7431456320233156,
+   "coverageStd": 0.07477372773243596,
+   "n": 10
+  },
+  {
+   "commsRange": 16,
+   "coverageMean": 0.7883273697287487,
+   "coverageStd": 0.06494473480667212,
+   "n": 10
+  },
+  {
+   "commsRange": 28,
+   "coverageMean": 0.8196333360370145,
+   "coverageStd": 0.09097256485228052,
+   "n": 10
+  },
+  {
+   "commsRange": 48,
+   "coverageMean": 0.8499089210935157,
+   "coverageStd": 0.08475150395710364,
+   "n": 10
+  },
+  {
+   "commsRange": "unlimited",
+   "coverageMean": 0.8531605382194538,
+   "coverageStd": 0.08026882770228563,
+   "n": 10
+  }
+ ]
+}
