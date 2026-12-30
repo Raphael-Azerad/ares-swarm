@@ -4,6 +4,8 @@ Send three Mars rovers across unknown terrain and measure whether sharing a map 
 
 ![ARES Swarm in action](screenshots/demo.gif)
 
+[**Try the live demo →**](https://raphael-azerad.github.io/ares-swarm/app/) · [MIT license](LICENSE)
+
 **Run locally** · [Download ZIP](https://github.com/Raphael-Azerad/ares-swarm/archive/refs/heads/main.zip), extract it and open `app/index.html` in a browser. No account or server required.
 
 **Try this** · Watch the team split up, simulate a rover failure and switch to the map. Run the same seed in independent mode to compare coverage.
@@ -97,3 +99,7 @@ results/           experiment output from the CLI
 ```
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the design and [LEARNING.md](LEARNING.md) for a guided explanation with exercises.
+
+## License
+
+The original code is available under the [MIT license](LICENSE). Third-party data and assets are excluded and remain subject to their own terms.
